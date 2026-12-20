@@ -22,9 +22,40 @@
     <meta property="og:url" content="https://implytics.com/">
     <meta property="og:locale" content="en_GB">
 
-    <!-- External stylesheet -->
-    <link rel="stylesheet" href="assets/css/style.css">
-</head>
+    <!-- Structured Data - DIS-007 -->
+<script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "Organization",
+            "@id": "https://implytics.com/#organization",
+            "name": "Implytics Lab",
+            "url": "https://implytics.com/",
+            "description": "An independent research and innovation laboratory connecting data, people, technology and organisational performance.",
+            "slogan": "Trust · Turn · Transform · Improve",
+            "knowsAbout": [
+                "People Analytics",
+                "Artificial Intelligence",
+                "Customer Experience",
+                "Digital Transformation",
+                "Applied Analytics",
+                "Data Visualisation"
+            ]
+        },
+        {
+            "@type": "WebSite",
+            "@id": "https://implytics.com/#website",
+            "url": "https://implytics.com/",
+            "name": "Implytics Lab",
+            "inLanguage": "en-GB",
+            "publisher": {
+                "@id": "https://implytics.com/#organization"
+            }
+        }
+    ]
+}
+</script>
 
 <body>
 
