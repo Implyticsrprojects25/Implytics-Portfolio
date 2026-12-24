@@ -133,10 +133,45 @@ section h2 {
     box-shadow: 0 4px 15px #10263f0d;
 }
 
-.card h3 {
-    color: var(--teal);
-    margin-top: 0;
+
+/* 05A — Research domains responsive layout */
+
+#research .grid {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
 }
+
+#research .card {
+    grid-column: span 2;
+}
+
+#research .card:nth-child(4) {
+    grid-column: 2 / span 2;
+}
+
+#research .card:nth-child(5) {
+    grid-column: 4 / span 2;
+}
+
+/* Tablet layout */
+
+@media (max-width: 900px) {
+    #research .grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    #research .grid .card {
+        grid-column: auto;
+    }
+}
+
+/* Mobile layout */
+
+@media (max-width: 600px) {
+    #research .grid {
+        grid-template-columns: 1fr;
+    }
+}
+
 
 /* 06 — Reusable buttons */
 
